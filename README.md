@@ -128,7 +128,7 @@ I choose tools based on what a project needs, and I'm always exploring something
 
 ## Elsewhere
 
-- **Portfolio:** [codesbyaashu.vercel.app](https://codesbyaashu.vercel.app/)
+- **Portfolio:** [codesbyaashu.vercel.app](https://cdaashu.site/)
 - **GitHub:** [@CodesByAashu](https://github.com/CodesByAashu)
 - **Telegram:** [@oxidsed](https://t.me/oxidsed)
 
