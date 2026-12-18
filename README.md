@@ -1,87 +1,141 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:790B13,100:3B0710&text=Aayush%20Maurya&fontColor=FFF0DC&fontSize=46&fontAlignY=38&desc=Building%20things.%20Exploring%20ideas.%20Making%20them%20real.&descAlignY=60&descSize=14" width="100%" alt="Aayush Maurya profile banner" />
+# Aayush Maurya
 
-<a href="https://github.com/codesbyaashu">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=790B13&center=true&vCenter=true&width=650&lines=Curiosity-driven+developer;Turning+ideas+into+projects;Experimenting%2C+building%2C+learning" alt="Animated introduction" />
-</a>
+**I build things, explore ideas, and turn experiments into working projects.**
 
-<p>
-  <a href="https://github.com/codesbyaashu?tab=repositories"><img src="https://img.shields.io/badge/Explore_Projects-790B13?style=for-the-badge&logo=github&logoColor=FFF0DC" alt="Explore projects" /></a>
-  <a href="https://codesbyaashu.vercel.app/"><img src="https://img.shields.io/badge/My_Portfolio-3B0710?style=for-the-badge&logo=vercel&logoColor=FFF0DC" alt="Portfolio" /></a>
-</p>
+[Portfolio](https://codesbyaashu.vercel.app/) &nbsp;·&nbsp; [Repositories](https://github.com/CodesByAashu?tab=repositories) &nbsp;·&nbsp; [Contact](https://t.me/oxidsed)
 
 </div>
 
 ---
 
-## `01` — About
+## A little about me
 
-I'm Aayush — a developer who enjoys turning curious ideas into real projects.
+I'm a developer driven by curiosity. I enjoy taking an idea apart, understanding how it works, and building my own version of it.
 
-I like experimenting with software, exploring how things work, and building tools with thoughtful design. For me, the interesting part is not just writing code; it's taking an idea from a rough concept to something people can actually use.
+My projects move between browser experiences, practical developer tools, and experiments with software. I care about useful details: a clear interface, sensible functionality, and a build that feels complete.
 
 <details>
-<summary><strong>More about what I enjoy</strong></summary>
+<summary><strong>What guides my work</strong></summary>
 
-- Exploring ideas and learning by building.
-- Creating practical tools and browser-based experiences.
-- Experimenting with local-first software and lightweight workflows.
-- Improving usability, interface design, and the details that make a project feel complete.
+- **Explore:** follow interesting questions and unfamiliar ideas.
+- **Build:** turn concepts into real, usable projects.
+- **Refine:** keep the experience focused, clear, and considered.
 
 </details>
 
-## `02` — Tech I use
+## Selected work
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,html,css,git,github,linux,vscode&perline=8" alt="Technology icons" />
-</p>
+A selection of things I've been building. Open a project to explore its code, documentation, and development.
 
-## `03` — Projects
+<table>
+<tr>
+<td width="50%" valign="top">
 
-I prefer showing real work rather than filling a profile with placeholder projects.
+### 01 / Universe Studio
 
-<p align="center">
-  <a href="https://github.com/codesbyaashu?tab=repositories">
-    <img src="https://img.shields.io/badge/Browse_all_repositories-View_on_GitHub-790B13?style=for-the-badge&logo=github&logoColor=white" alt="Browse repositories" />
-  </a>
-</p>
+**A 3D universe editor in the browser.**
+
+Create and customize stars, planets, and moons in an interactive 3D scene. Save universes locally and move projects through JSON import and export.
+
+[Explore repository ↗](https://github.com/CodesByAashu/universe-studio)
 
 <details>
-<summary><strong>What you'll find in my repositories</strong></summary>
+<summary>Project details</summary>
 
-Experiments, developer tools, web projects, and ideas in progress. Open a repository to see its README for features, setup, and implementation details.
+- Three.js-powered 3D scene
+- Multiple universe projects
+- Customizable celestial bodies
+- Browser storage and project portability
 
 </details>
+</td>
+<td width="50%" valign="top">
 
-## `04` — GitHub activity
+### 02 / LocalPaste
 
-<div align="center">
+**A private pastebin for your local network.**
 
-<a href="https://github.com/codesbyaashu">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=codesbyaashu&show_icons=true&hide_border=true&rank_icon=github&theme=transparent&title_color=790B13&icon_color=790B13" alt="GitHub statistics" />
-</a>
-<a href="https://github.com/codesbyaashu">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=codesbyaashu&layout=compact&hide_border=true&theme=transparent&title_color=790B13" alt="Most used languages" />
-</a>
+A self-hosted way to create and share text or code snippets across devices on the same network.
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=codesbyaashu&bg_color=ffffff00&color=790B13&line=790B13&point=3B0710&area=true&hide_border=true" width="100%" alt="Contribution activity graph" />
+[Explore repository ↗](https://github.com/CodesByAashu/localpaste)
 
-</div>
+<details>
+<summary>Project details</summary>
 
-## `05` — Find me
+- No account or cloud service
+- Browser-based paste composer and viewer
+- LAN sharing
+- Built with Node.js built-ins
 
-<p align="center">
-  <a href="https://github.com/codesbyaashu"><img src="https://img.shields.io/badge/GitHub-codesbyaashu-181717?style=flat-square&logo=github" alt="GitHub" /></a>
-  <a href="https://codesbyaashu.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-790B13?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 03 / Text To Study
+
+**Turn study documents into a listening experience.**
+
+Import documents, browse extracted topics, and listen with sentence-by-sentence playback and synchronized highlighting.
+
+[Explore repository ↗](https://github.com/CodesByAashu/text-to-study)
+
+<details>
+<summary>Project details</summary>
+
+- Document text extraction
+- Topic-organized reading
+- Text-to-speech playback
+- Local, self-hosted workflow
+
+</details>
+</td>
+<td width="50%" valign="top">
+
+### 04 / cURL2Py
+
+**From cURL commands to Python HTTP code.**
+
+Convert and inspect requests locally before using the generated Python code.
+
+[Explore repository ↗](https://github.com/CodesByAashu/curl2py)
+
+<details>
+<summary>Project details</summary>
+
+- cURL parsing and request analysis
+- Multiple Python HTTP client backends
+- Conversion diagnostics
+- Does not execute the supplied request during conversion
+
+</details>
+</td>
+</tr>
+</table>
+
+[View all repositories →](https://github.com/CodesByAashu?tab=repositories)
+
+## Tools & technologies
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,javascript,html,css,nodejs,threejs,git,linux&perline=8" alt="Python, JavaScript, HTML, CSS, Node.js, Three.js, Git and Linux" />
 </p>
 
+I choose tools based on what a project needs, and I'm always exploring something new.
+
+## Elsewhere
+
+- **Portfolio:** [codesbyaashu.vercel.app](https://codesbyaashu.vercel.app/)
+- **GitHub:** [@CodesByAashu](https://github.com/CodesByAashu)
+- **Telegram:** [@oxidsed](https://t.me/oxidsed)
+
+---
+
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=codesbyaashu&style=flat-square&color=790B13&label=PROFILE+VIEWS" alt="Profile views" />
-
-**Curiosity first. Build, learn, repeat.**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=90&section=footer&color=0:3B0710,100:790B13" width="100%" alt="" />
+*Curiosity is the starting point. Building is how I explore it.*
 
 </div>
